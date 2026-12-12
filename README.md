@@ -1,4 +1,4 @@
-# Examination Billing System
+# 📝 Examination Billing System
 
 A web-based system that automates the calculation of remuneration for theory and practical exam evaluators at Colleges. Evaluator details are entered once, and the payable amount is calculated and displayed instantly.
 
@@ -6,11 +6,11 @@ A web-based system that automates the calculation of remuneration for theory and
 
 ---
 
-## Problem Statement
+## 🎯 Problem Statement
 
 Evaluator billing is usually done on paper or in spreadsheets. This causes calculation errors, inconsistent totals, repeated verification and delayed payments. This project replaces manual billing with an automated, accurate and consistent calculation system.
 
-## Objectives
+## 🎯 Objectives
 
 - Eliminate manual calculation errors in evaluator billing
 - Automatically compute remuneration from the entered evaluation details
@@ -18,7 +18,7 @@ Evaluator billing is usually done on paper or in spreadsheets. This causes calcu
 - Keep billing consistent across theory and practical evaluations
 - Reduce administrative workload
 
-## Features
+## ✨ Features
 
 - Exam type selection: Theory or Practical
 - Evaluator data entry with input validation
@@ -29,16 +29,16 @@ Evaluator billing is usually done on paper or in spreadsheets. This causes calcu
 - Admin panel to add users and add, edit or delete examiner records
 - Login-based access to billing features
 
-## Tech Stack
+## 🛠 Tech Stack
 
 | Layer | Technology |
 |---|---|
 | Frontend | HTML, CSS, JavaScript |
 | Backend | Python, Django |
-| Database | <SQLite> |
-| Hosting | <Render> |
+| Database | SQLite |
+| Hosting | Render |
 
-## Billing Logic
+## 🧮 Billing Logic
 
 **Theory:** `Valuation Charge = No. of Scripts × Rate per Script` (plus reviewer charge, if applicable)
 
@@ -53,7 +53,7 @@ Net Payable      = Amount after TDS + Daily Allowance (DA) + Travel Allowance (T
 
 **Example (Theory):** 40 scripts × ₹30 = ₹1200 → TDS ₹120 → ₹1080 + DA ₹625 + TA ₹350 = **₹2055**
 
-## Screenshots
+## 🧮 Screenshots
 
 | Home | Theory Entry | Practical Entry |
 |---|---|---|
@@ -63,7 +63,7 @@ Net Payable      = Amount after TDS + Daily Allowance (DA) + Travel Allowance (T
 |---|---|---|
 | ![Theory Records](docs/screenshots/theory_records.png) | ![Practical Records](docs/screenshots/practical_records.png) | ![Admin](docs/screenshots/admin.png) |
 
-## Project Structure
+## 🏗 Project Structure
 
 ```
 bec-examination-billing-system/
@@ -76,7 +76,7 @@ bec-examination-billing-system/
 └── docs/                # report, flowcharts, screenshots
 ```
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
 **Prerequisites:** Python 3.9+ and pip
 
@@ -104,7 +104,7 @@ python manage.py runserver
 
 Open `http://127.0.0.1:8000/` in your browser. The admin panel is at `/admin/`.
 
-## Usage
+## 🧩 Usage
 
 1. Open the home page and select **Theory Examination** or **Practical Examination**.
 2. Fill in the evaluator details and billing parameters, then submit.
@@ -114,11 +114,11 @@ Open `http://127.0.0.1:8000/` in your browser. The admin panel is at `/admin/`.
 
 **Demo admin login:** `<username>` / `<password>`
 
-## Testing
+## 🧪 Testing
 
 Unit, integration, system, validation, user acceptance and performance testing were done. Ten manual test cases (TC01 to TC10) covered login validation, billing input, calculation accuracy and record storage. All passed.
 
-## Future Scope
+## 🚀 Future Scope
 
 - Configurable billing rules and rates without code changes
 - Department-wise billing support

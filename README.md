@@ -53,7 +53,7 @@ Net Payable      = Amount after TDS + Daily Allowance (DA) + Travel Allowance (T
 
 **Example (Theory):** 40 scripts × ₹30 = ₹1200 → TDS ₹120 → ₹1080 + DA ₹625 + TA ₹350 = **₹2055**
 
-## 🧮 Screenshots
+## 💻 Screenshots
 
 | Home | Theory Entry | Practical Entry |
 |---|---|---|
@@ -127,7 +127,7 @@ Unit, integration, system, validation, user acceptance and performance testing w
 - Integration with accounting systems
 - Scalability for large volumes of billing data
 
-## Team
+## 👥 Team
 
 | Name | USN |
 |---|---|

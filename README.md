@@ -1,8 +1,8 @@
-# BEC Examination Billing System
+# Examination Billing System
 
-A web-based system that automates the calculation of remuneration for theory and practical exam evaluators at Basaveshwar Engineering College, Bagalkote. Evaluator details are entered once, and the payable amount is calculated and displayed instantly.
+A web-based system that automates the calculation of remuneration for theory and practical exam evaluators at Colleges. Evaluator details are entered once, and the payable amount is calculated and displayed instantly.
 
-🔗 **Live Demo:** <your-hosted-website-link>
+🔗 **Live Demo:** <your-hosted-website-linkhttps://examination-billing-system-a9h5.onrender.com/>
 
 ---
 
@@ -35,8 +35,8 @@ Evaluator billing is usually done on paper or in spreadsheets. This causes calcu
 |---|---|
 | Frontend | HTML, CSS, JavaScript |
 | Backend | Python, Django |
-| Database | <SQLite / MySQL / PostgreSQL> |
-| Hosting | <Render / PythonAnywhere / other> |
+| Database | <SQLite> |
+| Hosting | <Render> |
 
 ## Billing Logic
 
@@ -131,10 +131,8 @@ Unit, integration, system, validation, user acceptance and performance testing w
 
 | Name | USN |
 |---|---|
-| Preksha B. Angadi | 2BA23CS072 |
-| Srushti B. Ramnayak | 2BA23CS107 |
 | Ranjitha H. Talawar | 2BA23CS078 |
-| Veena S. Bagewadi | 2BA22CS117 |
+| Preksha B. Angadi | 2BA23CS072 |
 
 **Project Guide:** Prof. J. M. Hurakadli
 **Co-ordinator:** Prof. B. S. Malapur
